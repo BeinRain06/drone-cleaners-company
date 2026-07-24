@@ -2,7 +2,7 @@
 <template>
   <div class="footer__container w-full">
     <div
-      class="footer__content w-full h-full text-[var(--bg-primary)] bg-[var(--text-title)]"
+      class="footer__content w-full h-full text-[var(--bg-primary)] bg-[var(--bg-secondary)]"
     >
       <div class="footer__upper-content w-full px-[5%] py-[7.5%]">
         <div class="footer__brand w-full">
@@ -24,36 +24,44 @@
             </div>
           </div>
         </div>
-        <div class="footer__group-link flex flex-col gap-[var(--spacing4)]">
+        <div
+          class="footer__group-link flex flex-col items-start gap-[var(--spacing4)]"
+        >
           <h3>Home</h3>
-          <div class="footer__items flex flex-col">
+          <div class="footer__items flex flex-col items-start mx-[5%]">
             <a class="footer_item-link mt-[var(--spacing3)]">home</a>
             <a class="footer_item-link mt-[var(--spacing3)]">services</a>
             <a class="footer_item-link mt-[var(--spacing3)]">why us?</a>
           </div>
         </div>
         <div
-          class="footer__group-link flex flex-col flex flex-col gap-[var(--spacing4)]"
+          class="footer__group-link flex flex-col flex flex-col items-start gap-[var(--spacing4)]"
         >
           <h3>Mission</h3>
-          <div class="footer__items flex flex-col">
+          <div class="footer__items flex flex-col items-start mx-[5%]">
             <a class="footer_item-link mt-[var(--spacing3)]">mission</a>
             <a class="footer_item-link mt-[var(--spacing3)]">FAQs</a>
           </div>
         </div>
         <div
-          class="footer__group-link flex flex-col flex flex-col gap-[var(--spacing4)]"
+          class="footer__group-link flex flex-col flex flex-col items-start gap-[var(--spacing4)]"
         >
           <h3>Contact</h3>
-          <div class="footer__items flex flex-col">
-            <a class="footer_item-link mt-[var(--spacing3)]"
-              ><span>email:</span> <span>example@yahoo.com</span></a
-            >
-            <a class="footer_item-link mt-[var(--spacing3)]"
-              ><span>tel:</span> <span>+237 670 000 000 / 690 000 000 </span></a
+          <div class="footer__items flex flex-col items-start mx-[5%]">
+            <div class="footer_item-link mt-[var(--spacing3)]">
+              <div class="phone__number">
+                <span>T</span> <span>+237 670 000 000 </span>
+              </div>
+              <div class="phone__number">
+                <span>T</span> <span>+237 690 000 000 </span>
+              </div>
+            </div>
+            <a
+              class="footer_item-link flex flex-col items-start mt-[var(--spacing3)]"
+              ><span>Email:</span> <span>example@yahoo.com</span></a
             >
             <div
-              class="footer__media w-11/12 mt-[var(--spacing6)] flex flex-row justify-end gap-[var(--spacing6)]"
+              class="footer__media w-11/12 mt-[var(--spacing7)] flex flex-row justify-end gap-[var(--spacing6)]"
             >
               <div class="footer__social-media">
                 <!--facebook icon-->
@@ -136,7 +144,7 @@
 }
 
 .footer__brand-tagline {
-  font-family: var(--ff-title);
+  font-family: var(--ff-subtitle);
   opacity: 0.72;
 }
 
@@ -153,7 +161,7 @@
 }
 
 .footer__lower-content {
-  font-family: var(--ff-title);
+  font-family: var(--ff-subtitle);
   font-size: calc(0.7875rem + 0.1vw);
   opacity: 0.72;
 }
