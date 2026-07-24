@@ -12,6 +12,7 @@
 :root {
   --bg-primary: hsl(0, 0%, 100%);
   --bg-secondary: hsl(211, 88%, 10%);
+  --bg-tertiary: hsl(0, 2%, 94%);
   --text-title: hsl(211, 47%, 34%);
   --text-primary: hsl(0, 0%, 15%);
   --text-secondary: hsl(0, 0%, 20%);
@@ -213,6 +214,38 @@ p {
   }
 }
 
+p.small__p {
+  font-size: 1.2375rem;
+  @media (max-width: 1024px) {
+    font-size: 1.2375rem;
+    @media (max-width: 768px) {
+      font-size: 1.125rem;
+      @media (max-width: 520px) {
+        font-size: 1.125rem;
+        @media (max-width: 375px) {
+          font-size: 0.9rem;
+        }
+      }
+    }
+  }
+}
+
+span {
+  font-size: 1.0125rem;
+  @media (max-width: 1024px) {
+    font-size: 1.0125rem;
+    @media (max-width: 768px) {
+      font-size: 0.9rem;
+      @media (max-width: 520px) {
+        font-size: 0.9rem;
+        @media (max-width: 375px) {
+          font-size: 0.7875rem;
+        }
+      }
+    }
+  }
+}
+
 li {
   font-size: 1.4625rem;
   line-height: 1.35;
@@ -276,13 +309,16 @@ a.button__secondary {
   background-color: transparent;
   border: 1px solid var(--accent-color-1);
   border-radius: 16px;
+  transition: all 1s ease-in-out;
 
   &:hover {
+    color: var(--bg-primary);
+    background-color: var(--text-title);
     border: 1px solid transparent;
-    background-color: var(--accent-color-1);
   }
   &:focus-visible {
-    background-color: var(--accent-color-1);
+    color: var(--bg-primary);
+    background-color: var(--text-title);
     border: 2px solid var(--bg-primary);
   }
 
