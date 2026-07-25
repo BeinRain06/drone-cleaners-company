@@ -33,7 +33,7 @@
   --spacing8: 2.25rem;
   --spacing9: 4.5rem;
 
-  --text-link-big: calc(1.4625rem + 0.075vw);
+  --text-link-big: calc(1.6875rem + 0.075vw);
   --text-link-medium: calc(1.35rem + 0.075vw);
   --text-link-small: calc(0.9rem + 0.075vw);
 }
@@ -269,7 +269,7 @@ a.button__primary {
   font-family: var(--ff-link);
   line-height: 1.35;
   /* letter-spacing: -0.24px; */
-  padding: 0.525rem 0.9rem;
+  padding: 0.5625em 0.9em;
   margin: 0 0 0.225rem;
   color: var(--bg-primary);
   background-color: var(--accent-color-1);
@@ -303,7 +303,7 @@ a.button__secondary {
   font-weight: 600;
   line-height: 1.35;
   /* letter-spacing: -0.24px; */
-  padding: 0.525rem 0.9rem;
+  padding: 0.5625em 0.9em;
   margin: 0 0 0.225rem;
   color: var(--accent-color-2);
   background-color: transparent;

@@ -21,23 +21,49 @@ export default defineComponent({
 <template>
   <div class="home__container">
     <div>HomePage</div>
+<section id="hero">
+  <div class="hero__container">
+    <div class="hero__content relative">
+      <div class="hero__desc w-[70%]">
+        <h1 class="hero__value opacity-95">
+          Nettoyage des <div class="text-[var(--accent-color-1)] opacity-90">revêtements extérieurs</div> de bâtiments, hôtels et entreprises. 
+        </h1>
+        <h3 class="hero__subvalue pb-[var(--spacing3)] text-[var(--bg-primary)] opacity-70">
+          Restaurez l'image de votre construction et suscitez la curiosité des grands investisseurs et du public envers votre activité.
+        </h3>
+        <div class="hero__profile-2"></div>
+
+        <div class="hero__btn w-full pt-[var(--spacing8)] pb-[var(--spacing3)] pl-[var(--spacing9)] flex flex-row justify-left gap-[var(--spacing6)]">
+            <a class="button__primary text-[var(--text-link-big)] ">Essayez Notre Solution</a>
+            <a class="button__secondary text-[var(--text-link-big)]">&#8594 Contactez Nous</a>
+          </div>
+      </div>
+    </div>
+  </div>
+</section>
+
     <section id="mission__home">
-      <div class="mission__container flex flex-row gap-[var(--spacing8)]">
-        <div class="mission__profile w-[48%] p-[var(--spacing2)]">
+      <div class="mission__container">
+        <h3 class="mission__gen-title font-title italic font-light text-[var(--text-title)]">Notre Particularité...</h3>
+        <div class="mission__content pt-[5.4rem] px-[var(--spacing9)] flex flex-row justify-between gap-[var(--spacing6)]">
+        <div class="mission__profile relative w-[50%] p-[var(--spacing2)]">
+
+          <div class="mission__profile-shadow"></div>
           <div class="mission__profile-img">
             
           </div>
         </div>
-        <div class="mission__desc w-[52%] pt-[var(--spacing4)]">
-          <h3 class="mission__title text-[var(--text-title)] tracking-wider">MISSION</h3>
+        <div class="mission__desc w-[46%] pt-[var(--spacing4)] text-left">
+          <h2 class="mission__title text-[var(--text-title)] tracking-wider">MISSION</h2>
           <div class="mission_talk pt-[var(--spacing6)]">
             <h4 class="mission__desc-resume pb-[var(--spacing8)] opacity-85">Vos façades extérieures représentent l'un des premiers signaux que des acteurs de diverses secteurs utilisent pour juger de la légitimité de ce qui s'y passe à l'intérieur.</h4>
           <p class="mission__desc-hook pb-[var(--spacing8)] text-[var(--text-secondary)]">Notre mission est d'aider les nouveaux publics, visiteurs et futurs partenaires à prendre votre offre au sérieux — avant même qu'un mot ne soit échangé.</p>
-          <div class="mission__btn pt-[var(--spacing3)] pb-[var(--spacing4)]">
+          <div class="mission__btn pt-[var(--spacing4)] pb-[var(--spacing4)]">
             <a class="button__secondary text-[var(--text-link-medium)]">&#8594 Plus à Propos de Nous</a>
           </div>
           </div>
         </div>
+      </div>
       </div>
     </section>
 
@@ -300,25 +326,81 @@ export default defineComponent({
   </div>
 </template>
 <style scoped>
+/* utilities */
+h1 {
+  color: hsl(211, 67%, 35%);
+}
+
+.hero__btn {
+  a.button__primary {
+    background-color: hsl(54, 60%, 36%);
+  }
+
+  a.button__secondary {
+    border: 1px solid transparent;
+  }
+}
+
+/* hero section */
+.hero__container {
+  width: 100%;
+  height: 41.625rem;
+}
+
+.hero__content {
+  width: 100%;
+  height: 100%;
+  padding : var(--spacing1) var(--spacing7) 0; 
+  background: url("../assets/images/hero-drone-cleaning-1.jpg") no-repeat -40% 30%/cover;
+
+  .hero__profile-2  {
+  position:absolute;
+  top: 14.5%;
+  right: -11.5%;
+  width:80%;
+  height:85%;
+  background: url("../assets/images/hero-image-without-background.png") no-repeat  center 28%/cover;
+}
+}
+
+.hero__profile-2  {
+  position:absolute;
+  width:60%;
+  height:100%;
+}
+
 /* mission section */
 .mission__container {
   width: 100%;
   height: max-content;
-  padding: var(--spacing8) var(--spacing9) 7.2rem;
+  padding: 5.85rem 0 5.5125rem;
 }
 
-.mission__profile .mission__profile-img {
+.mission__profile  {
+  z-index: 2;
+
+  .mission__profile-shadow {
+    position: absolute;
+    top: 2.5rem;
+    left: 0rem;
+    width: 100%;
+    height: 90%;
+    background-color: hsl(15, 23%, 42%);
+    border-radius: 24px;
+    opacity: 1;
+    z-index: -1;
+  }
+
+  .mission__profile-img {
   width: 100%;
-  aspect-ratio: 16/11;
+  aspect-ratio: 16/14;
   background: url("../assets/images/joergelman-secretary-338561_1280.jpg")
     no-repeat center/cover;
-    border-radius: 24px;
+    border-radius: 16px;
+}
 }
 
-.mission__desc {
-  width: 86%;
-  text-align: left;
-}
+
 
 /* services */
 .services__container {
